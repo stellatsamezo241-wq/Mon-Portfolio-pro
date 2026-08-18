@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0F0F13;
+    color: #F5F3EE;
+  }
+  
+  /* Sleek Gold & Charcoal Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0F0F13;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1E1E26;
+    border-radius: 4px;
+    border: 1px solid rgba(212, 168, 67, 0.2);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D4A843;
+  }
+}
+
+/* Custom Utilities for Micro-Interactions */
+.magnetic-btn {
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.magnetic-btn:hover {
+  transform: scale(1.03) translateY(-1px);
+}
+
+.card-hover {
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-hover:hover {
+  transform: scale(1.01) translateY(-2px);
+  border-color: rgba(212, 168, 67, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(212, 168, 67, 0.1);
+}
+
+/* Radial Ambient Glow */
+.gold-glow-bg {
+  background: radial-gradient(circle at 50% 30%, rgba(212, 168, 67, 0.12) 0%, rgba(15, 15, 19, 0) 70%);
+}
+
+.gold-glow-card {
+  background: radial-gradient(circle at 0% 0%, rgba(212, 168, 67, 0.08) 0%, rgba(30, 30, 38, 1) 100%);
+}
