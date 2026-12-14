@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="bg-[#0A0A0E] text-cream pt-16 pb-12 px-6 rounded-t-[3.5rem] border-t border-white/10 relative overflow-hidden">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-        
+
         {/* Left: Name & Tagline */}
         <div>
           <h3 className="text-xl font-bold tracking-tight uppercase text-cream mb-1">
@@ -27,9 +27,9 @@ export default function Footer() {
 
         {/* Right: Copyright & Vibe Coding */}
         <div className="text-xs font-mono text-muted-gray flex flex-col items-center md:items-end gap-1">
-          <span className="flex items-center gap-1.5 text-cream/80">
-            Fait avec le vibe coding <Sparkles className="w-3.5 h-3.5 text-gold inline" />
-          </span>
+          {/* <span className="flex items-center gap-1.5 text-cream/80"> */}
+          {/* <Sparkles className="w-3.5 h-3.5 text-gold inline" /> */}
+          {/* </span> */}
           <span>© 2026 — Tous droits réservés</span>
         </div>
 
